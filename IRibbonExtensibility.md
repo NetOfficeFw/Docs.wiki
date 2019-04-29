@@ -1,7 +1,7 @@
 # Why is it so hard to shim IRibbonExtensibility?
 
-> Original blog post: https://blogs.msdn.microsoft.com/andreww/2007/03/09/why-is-it-so-hard-to-shim-iribbonextensibility/
-> Author: Garry Trinder
+> Original blog post: https://blogs.msdn.microsoft.com/andreww/2007/03/09/why-is-it-so-hard-to-shim-iribbonextensibility/  
+> Author: Garry Trinder  
 > Date: March 9, 2007
 
 The COM Shim Wizards are a set of Visual Studio 2005 project wizards that automate the generation of COM shims for non-VSTO managed Office extensions. These shims support COM add-ins, smart tags and real-time data components. The shim for each is broadly similar, although there are obvious differences to allow for the different interfaces that each component implements, registration differences and so on.
