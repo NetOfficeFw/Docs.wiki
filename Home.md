@@ -1,1 +1,1 @@
-Welcome to the Docs wiki!
+[Why is it so hard to shim IRibbonExtensibility?](IRibbonExtensibility)
